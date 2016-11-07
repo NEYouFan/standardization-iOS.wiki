@@ -8,15 +8,14 @@
 * [XScope](https://github.com/NEYouFan/standardization-iOS/blob/master/DevelopTools-Docs/%E8%A7%86%E8%A7%89%E5%B7%A5%E5%85%B7-Xscope%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)
 
 ### 团队开发规范 ([学习目标](TeamWorkProtocol-goal))
-* [Obejective-C编码规范](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/DevelopSpecifications-Docs/Objective-C%E7%BC%96%E7%A0%81%E8%A7%84%E8%8C%83.md) 
-* [Swift编码规范](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/DevelopSpecifications-Docs/Swift%E7%BC%96%E7%A0%81%E8%A7%84%E8%8C%83.md)
-* [git规范](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/DevelopSpecifications-Docs/Git%E4%BD%BF%E7%94%A8%E8%A7%84%E8%8C%83.md) 
-* [项目工程组织规范](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/DevelopSpecifications-Docs/%E9%A1%B9%E7%9B%AE%E5%B7%A5%E7%A8%8B%E7%BB%84%E7%BB%87%E8%A7%84%E8%8C%83.md)
-* [项目页面编写规范-自定义View](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/DevelopSpecifications-Docs/%E9%A1%B9%E7%9B%AE%E9%A1%B5%E9%9D%A2%E7%BC%96%E5%86%99%E8%A7%84%E8%8C%83-%E8%87%AA%E5%AE%9A%E4%B9%89View.md)
-* [项目页面编写规范-静态TableVIew](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/DevelopSpecifications-Docs/%E9%A1%B9%E7%9B%AE%E9%A1%B5%E9%9D%A2%E7%BC%96%E5%86%99%E8%A7%84%E8%8C%83-%E9%9D%99%E6%80%81TableView.md)
-* [视觉交互规范经验总结](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/DevelopSpecifications-Docs/%E8%A7%86%E8%A7%89%E4%BA%A4%E4%BA%92%E8%A7%84%E8%8C%83.md)
-* [MarkDown编写规范](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/DevelopSpecifications-Docs/%E5%85%AC%E5%8F%B8Git-Markdown%E8%AF%AD%E6%B3%95%E8%A7%84%E8%8C%83.md)
-* [README编写规范](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/DevelopSpecifications-Docs/SDK-README%E7%BC%96%E5%86%99%E8%A7%84%E8%8C%83.md)
+* [Obejective-C编码规范](https://github.com/NEYouFan/standardization-iOS/blob/master/DevelopSpecifications-Docs/Objective-C%E7%BC%96%E7%A0%81%E8%A7%84%E8%8C%83.md) 
+* [Swift编码规范](https://github.com/NEYouFan/standardization-iOS/blob/master/DevelopSpecifications-Docs/Swift%E7%BC%96%E7%A0%81%E8%A7%84%E8%8C%83.md)
+* [git规范](https://github.com/NEYouFan/standardization-iOS/blob/master/DevelopSpecifications-Docs/Git%E4%BD%BF%E7%94%A8%E8%A7%84%E8%8C%83.md) 
+* [项目工程组织规范](https://github.com/NEYouFan/standardization-iOS/blob/master/DevelopSpecifications-Docs/%E9%A1%B9%E7%9B%AE%E5%B7%A5%E7%A8%8B%E7%BB%84%E7%BB%87%E8%A7%84%E8%8C%83.md)
+* [项目页面编写规范-自定义View](https://github.com/NEYouFan/standardization-iOS/blob/master/DevelopSpecifications-Docs/%E9%A1%B9%E7%9B%AE%E9%A1%B5%E9%9D%A2%E7%BC%96%E5%86%99%E8%A7%84%E8%8C%83-%E8%87%AA%E5%AE%9A%E4%B9%89View.md)
+* [项目页面编写规范-静态TableVIew](https://github.com/NEYouFan/standardization-iOS/blob/master/DevelopSpecifications-Docs/%E9%A1%B9%E7%9B%AE%E9%A1%B5%E9%9D%A2%E7%BC%96%E5%86%99%E8%A7%84%E8%8C%83-%E9%9D%99%E6%80%81TableView.md)
+* [视觉交互规范经验总结](https://github.com/NEYouFan/standardization-iOS/blob/master/DevelopSpecifications-Docs/%E8%A7%86%E8%A7%89%E4%BA%A4%E4%BA%92%E8%A7%84%E8%8C%83.md)
+* [README编写规范](https://github.com/NEYouFan/standardization-iOS/blob/master/DevelopSpecifications-Docs/SDK-README%E7%BC%96%E5%86%99%E8%A7%84%E8%8C%83.md)
 
 ### 控件库
 * [HTTableView](htui－httableview)
