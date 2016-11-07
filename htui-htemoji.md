@@ -4,4 +4,4 @@
 #### [学习目标 ](htui-htemoji-goal)
 
 ### 文档
-* [HTEmoji使用文档](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/HTUI-Docs/HTEmoji-README.md)
+* [HTEmoji使用文档](https://github.com/NEYouFan/standardization-iOS/blob/master/HTUI-Docs/HTEmoji-README.md)
