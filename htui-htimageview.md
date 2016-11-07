@@ -4,5 +4,5 @@
 #### [学习目标](htui-htimageview-goal)
 
 ### 文档
-* [HTImageView使用文档](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/HTUI-Docs/HTImageView-README.md)
+* [HTImageView使用文档](https://github.com/NEYouFan/standardization-iOS/blob/master/HTUI-Docs/HTImageView-README.md)
 * [SDWebImage 源码分析](http://draveness.me/ios-yuan-dai-ma-jie-xi-sdwebimage/)
