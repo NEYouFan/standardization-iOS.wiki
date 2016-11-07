@@ -2,10 +2,10 @@
 
 ### 开发工具 ([学习目标](devtools-goal))
 * [CocoaPods](https://github.com/NEYouFan/standardization-iOS/blob/master/DevelopTools-Docs/CocoaPods%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3.md)
-* [Charles](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/DevelopTools-Docs/Charles%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3.md)
-* [Network Link Conditioner](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/DevelopTools-Docs/%E6%A8%A1%E6%8B%9F%E7%BD%91%E7%BB%9C%E7%8A%B6%E6%80%81.md)
-* [Wireshark抓包](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/DevelopTools-Docs/%E4%BD%BF%E7%94%A8Wireshark%E6%8A%93%E5%8C%85.md)
-* [XScope](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/DevelopTools-Docs/%E8%A7%86%E8%A7%89%E5%B7%A5%E5%85%B7-Xscope%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)
+* [Charles](https://github.com/NEYouFan/standardization-iOS/blob/master/DevelopTools-Docs/Charles%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3.md)
+* [Network Link Conditioner](https://github.com/NEYouFan/standardization-iOS/blob/master/DevelopTools-Docs/%E6%A8%A1%E6%8B%9F%E7%BD%91%E7%BB%9C%E7%8A%B6%E6%80%81.md)
+* [Wireshark抓包](https://github.com/NEYouFan/standardization-iOS/blob/master/DevelopTools-Docs/%E4%BD%BF%E7%94%A8Wireshark%E6%8A%93%E5%8C%85.md)
+* [XScope](https://github.com/NEYouFan/standardization-iOS/blob/master/DevelopTools-Docs/%E8%A7%86%E8%A7%89%E5%B7%A5%E5%85%B7-Xscope%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)
 
 ### 团队开发规范 ([学习目标](TeamWorkProtocol-goal))
 * [Obejective-C编码规范](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/DevelopSpecifications-Docs/Objective-C%E7%BC%96%E7%A0%81%E8%A7%84%E8%8C%83.md) 
