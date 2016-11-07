@@ -1,7 +1,7 @@
 # iOS 标准化教程
 
 ### 开发工具 ([学习目标](devtools-goal))
-* [CocoaPods](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/DevelopTools-Docs/CocoaPods%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3.md)
+* [CocoaPods](https://github.com/NEYouFan/standardization-iOS/blob/master/DevelopTools-Docs/CocoaPods%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3.md)
 * [Charles](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/DevelopTools-Docs/Charles%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3.md)
 * [Network Link Conditioner](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/DevelopTools-Docs/%E6%A8%A1%E6%8B%9F%E7%BD%91%E7%BB%9C%E7%8A%B6%E6%80%81.md)
 * [Wireshark抓包](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/DevelopTools-Docs/%E4%BD%BF%E7%94%A8Wireshark%E6%8A%93%E5%8C%85.md)
