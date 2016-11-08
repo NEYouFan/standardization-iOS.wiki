@@ -2,7 +2,7 @@
 * [NEI最新版使用文档](https://g.hz.netease.com/HeartTouchOpen/nei_mobile/blob/dev/Version3.0/How-To-Use/nei%20mobile%E6%96%B0%E7%89%88%E6%9C%AC%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.md)
 
 
-(以下弃用)
+(以下为NEI的老文档)
 * [NEI_Mobile快速使用文档](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/HTNetworking-Docs/NEI_Mobile%E5%BF%AB%E9%80%9F%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3.md)
 * [移动端NEI使用规则](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/HTNetworking-Docs/%E7%A7%BB%E5%8A%A8%E7%AB%AFNEI%E4%BD%BF%E7%94%A8%E8%A7%84%E5%88%99.md)
 * [HTHTTP使用自动生成代码的相关问题](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/HTNetworking-Docs/NEI_Mobile%E4%BD%BF%E7%94%A8%E9%99%90%E5%88%B6%E4%B8%8E%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88.md) 
