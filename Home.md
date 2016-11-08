@@ -45,7 +45,7 @@
 
 
 ## 标准化大作业demo
-* [移动标准化demo项目总结文档](https://g.hz.netease.com/mobile-ios/Standardization/blob/master/standard-Docs/standard-demo-doc.md)
+* [移动标准化demo项目总结文档](https://github.com/NEYouFan/standardization-iOS/blob/master/standard-Docs/standard-demo-doc.md)
 * [移动标准化大作业](https://g.hz.netease.com/mobile-ios/document/tree/master/%E5%9F%B9%E8%AE%AD/%E7%A7%BB%E5%8A%A8%E7%AB%AF%E5%AE%9E%E8%B7%B5%E5%A4%A7%E4%BD%9C%E4%B8%9A)
 
 
