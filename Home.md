@@ -35,12 +35,8 @@
 * [NEI](htnetwork-nei)
 * [HTNetworking](htnetwork-htnetworking)
 
-### SDK库
+### 可开源SDK库
 * [CandyWebCache](sdk-candywebcache)
-* [push](sdk-push)
-* [APM](sdk-apm)
-* [HTTPDNS](sdk-httpdns)
-* [URS](sdk-urs)
 * [大白安全系统](sdk-safetyguard)
 
 
